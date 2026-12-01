@@ -41,7 +41,10 @@
 
 \ProcessOptionsX%\relax
 
-\ifthenelse{\equal{\docstyle}{dezando}}{\RequirePackage{notomath}}{\relax}
+% \ifthenelse{\equal{\docstyle}{dezando}}{\RequirePackage{notomath}}{\relax}
+% input docstyle
+\input{\packageDir/fonts/\docstyle}
+\input{\packageDir/headers/\docstyle}
 
 \relax
 
