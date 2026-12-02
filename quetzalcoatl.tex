@@ -91,6 +91,13 @@ $else$
     \usepackage[style=regular]{\packageDir/stylesets}
 $endif$
 
+$if(numberSections)$
+
+$else$
+\renewcommand{\marginsecnumber}[1]{\relax}
+$endif$
+
+
 $if(sansBody)$
 	\renewcommand{\familydefault}{\sfdefault}
 $endif$
