@@ -1,6 +1,29 @@
 # Quetzalcoatl
 > A pandoc/LuaLaTeX template for everyday typesetting.
 
+> [!IMPORTANT]
+> This template is being rewritten.
+>
+> You can see my plans in `TODO.md`. Essentially, I'm planning on making
+> this work much better and far smoother than my old LaTeX template. This
+> includes, most importantly, a new style and font management system. The
+> goal is to make this whole template much easier to work with in the
+> future, so that you can, among other things, define your own styles, or
+> overwrite values in loaded styles without needing to create an entirely
+> new one.
+> 
+> One thing I would like to do here is include datastructures to manage
+> styles. I don't know if that will be possible, but I think that it is
+> worth trying. This can be done with `expl3` using `prop_new`, however,
+> there is also the option to use Lua, since I am using LuaLaTeX now. This
+> means that writing in different variables and such should actually be
+> quite easy, and I think that I should take advantage of this new-found
+> power.
+> 
+> One major goal is to avoid using so many `\input` commands, since that
+> can terribly slow down compile times, and with LuaLaTeX being *so* much
+> slower than XeLaTeX, I don't want to make it worse.
+
 The original pandoc template is, by most respects, *passable*, but not
 exactly great; it's mediocre at best. So, I went ahead and made a template
 for myself. It's nothing fancy---there isn't any beamer functionality or
