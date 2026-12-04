@@ -91,10 +91,13 @@ $else$
     \usepackage[style=regular]{\packageDir/stylesets}
 $endif$
 
-$if(numberSections)$
-
+$if(unnumberedSections)$
+    \renewcommand{\marginsecnumber}[1]{\relax}
+    % \newcommand{\oldsection}[1]{\section{#1}}
+    % \renewcommand{\section}[1]{%
+    %     \section*{#1}
+    % }
 $else$
-\renewcommand{\marginsecnumber}[1]{\relax}
 $endif$
 
 
