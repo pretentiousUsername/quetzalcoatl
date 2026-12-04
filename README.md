@@ -1,5 +1,5 @@
 # Quetzalcoatl
-> A pandoc template for everyday typesetting.
+> A pandoc/LuaLaTeX template for everyday typesetting.
 
 The original pandoc template is, by most respects, *passable*, but not
 exactly great; it's mediocre at best. So, I went ahead and made a template
