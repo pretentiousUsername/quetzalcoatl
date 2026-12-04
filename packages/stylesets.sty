@@ -24,10 +24,6 @@
     \input{\packageDir/headers/#1}%
 }
 
-\DeclareOptionX{numberSections}[true]{
-
-}
-
 
 \definecolor{s2Color}{HTML}{a0a0a0}
 \definecolor{parColor}{RGB}{128, 128, 128}
@@ -45,6 +41,12 @@
 % input docstyle
 \input{\packageDir/fonts/\docstyle}
 \input{\packageDir/headers/\docstyle}
+
+% \ifthenelse{\equal{\numberedsections}{false}}{
+%     \renewcommand{\marginsecnumber}{\relax}
+% }{\relax}
+
+% \renewcommand{\marginsecnumber}{\undefined}
 
 \relax
 
